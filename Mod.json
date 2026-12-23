@@ -1,0 +1,19 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091" },
+    "version": "v1.0.0",
+    "id": "gdguy5108.gore-death",
+    "name": "Gore Death",
+    "developer": "gdguy5108",
+    "description": "Your icon splatters into red goo and chunks when you die.",
+    "settings": {
+        "chunks": {
+            "type": "int",
+            "name": "Gore amount",
+            "description": "How many pieces fly out on death.",
+            "default": 40,
+            "min": 5,
+            "max": 150
+        }
+    }
+}
